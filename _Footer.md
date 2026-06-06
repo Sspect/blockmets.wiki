@@ -1,6 +1,1 @@
----
-
-### Links
-
-- **BlockMets:** https://blockmets.no/  
-- **OsloMet Gaming:** https://www.oslometgaming.no/
+[blockmets.no](https://blockmets.no/) | [OsloMet Gaming](https://www.oslometgaming.no/)
