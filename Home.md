@@ -47,13 +47,15 @@ This documentation is written so that:
 
 BlockMets is organized into **seasons**, typically following the academic year.
 
-- Each season has its **own repository**
-- When a season ends, its repo is **frozen and archived**
-- The next season starts from a **fresh repo**, updated for the new Minecraft version and design goals
+- BlockMets is organized into seasons.
+- This repository always serves as the **live repository**, hosting the current season’s website and wiki.
+- When a season ends, this repository is **duplicated to create an archived snapshot** of that season.
+- The original repository then continues forward and is **updated in place** for the next season.
 
 Because of this:
-- Older repos may contain outdated information
-- This repo always represents the **current, authoritative state** of BlockMets
+- Archived repositories represent **historical snapshots** and may contain outdated information
+- This repository always represents the **current and authoritative state** of BlockMets
+
 
 ---
 
