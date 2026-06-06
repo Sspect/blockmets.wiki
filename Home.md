@@ -1,30 +1,118 @@
-# BlockMets Wiki
+# BlockMets — OsloMet Gaming Minecraft
 
-Welcome to the official **BlockMets Wiki**.
+Welcome to **BlockMets**, the long‑running Minecraft SMP operated by **OsloMet Gaming**.
 
-BlockMets is a long-running Minecraft project organized into yearly seasons. Each season introduces new themes, mechanics, and community goals while preserving the core values of collaboration, creativity, and experimentation.
+This repository hosts:
+- The **current season’s website**
+- The **only official BlockMets Wiki**
 
-This wiki serves as the central documentation hub for:
-- Players and contributors
-- Researchers and organizers
-- Developers and technical staff
-
----
-
-## Seasons Overview
-
-- **2024–2025** – Foundation season
-- **2025–2026** – Expansion and refinement
-- **2026–2027** – Planned future season (launching mid-August)
-
-Each season has its own page with detailed information.
+All documentation for BlockMets lives here while the season is active.  
+When a season ends, this repository is **duplicated and archived**, and a new repository becomes the live home for the next season.
 
 ---
 
-## Quick Links
+## What is BlockMets?
 
-- [About BlockMets](About-BlockMets)
-- [Gameplay](Gameplay)
-- [Mods and Plugins](Mods-and-Plugins)
-- [Rules and Conduct](Rules-and-Conduct)
-- [FAQ](FAQ)
+BlockMets is a **community‑driven Survival Multiplayer (SMP) Minecraft server** run by OsloMet Gaming.
+
+The goal is to provide:
+- A **mostly vanilla experience**
+- A **safe and friendly environment**
+- Just enough **server‑side tooling** to support a large, long‑running world
+
+The server is designed to support **~40 concurrent players** on a single shared world without requiring players to install any mods.
+
+---
+
+## Wiki Purpose
+
+This wiki exists to document **how BlockMets is run**, not just how to play on it.
+
+You will find information about:
+- The current season
+- Server philosophy and design decisions
+- Mods, datapacks, and why they are used
+- Commands and quality‑of‑life features
+- Rules, roles, and moderation practices
+- Operational notes and lessons learned from previous seasons
+
+This documentation is written so that:
+- **Players** understand how the server works  
+- **Helpers and admins** can operate the server consistently  
+- **Future organizers** can take over without starting from zero  
+
+---
+
+## Seasons & Archiving
+
+BlockMets is organized into **seasons**, typically following the academic year.
+
+- Each season has its **own repository**
+- When a season ends, its repo is **frozen and archived**
+- The next season starts from a **fresh repo**, updated for the new Minecraft version and design goals
+
+Because of this:
+- Older repos may contain outdated information
+- This repo always represents the **current, authoritative state** of BlockMets
+
+---
+
+## Design Philosophy
+
+BlockMets follows a few core principles:
+
+- **Vanilla First**  
+  Gameplay should feel like vanilla Minecraft unless there is a strong reason not to.
+
+- **Server‑Side Only**  
+  Players should never be required to install mods to join.
+
+- **Longevity Matters**  
+  The world is expected to last many months, so systems must scale over time.
+
+- **Transparency**  
+  Mods, rules, and admin tools are documented openly.
+
+- **Community Before Optimization**  
+  Decisions favor fairness, cooperation, and shared experiences over technical perfection.
+
+---
+
+## About Mods & Datapacks
+
+While BlockMets aims to stay close to vanilla, **some non‑vanilla features are necessary**:
+
+- Administration and moderation tools
+- Protection against griefing
+- Quality‑of‑life improvements
+- Systems to prevent resource exhaustion (e.g. in the End)
+
+All such additions are:
+- **Server‑side**
+- **Documented**
+- Chosen to minimize impact on vanilla gameplay
+
+---
+
+## About OsloMet Gaming
+
+BlockMets is operated by **OsloMet Gaming**, a student organization at Oslo Metropolitan University.
+
+Access to the server is coordinated through the OsloMet Gaming community, and participation requires following the server rules and community guidelines.
+
+---
+
+## Status of This Wiki
+
+This wiki is:
+- ✅ The **only official BlockMets wiki**
+- ✅ Updated for the **current season**
+- ✅ Archived automatically when the season ends
+
+If you are reading this in an archived repository, treat the information as **historical reference** rather than current policy.
+
+---
+
+Happy mining,  
+**OsloMet Gaming** 🎮
+``
