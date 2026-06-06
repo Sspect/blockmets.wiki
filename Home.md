@@ -1,43 +1,30 @@
-# 🎮 OsloMet Gaming – Minecraft Server Wiki
+# BlockMets Wiki
 
-Velkommen til den offisielle wiki‑en for **OsloMet Gaming Minecraft Server**!  
-Denne wiki‑en er ment for både spillere og admins, og inneholder alt du trenger
-for å komme i gang, forstå reglene og bruke serverens funksjoner.
+Welcome to the official **BlockMets Wiki**.
 
----
+BlockMets is a long-running Minecraft project organized into yearly seasons. Each season introduces new themes, mechanics, and community goals while preserving the core values of collaboration, creativity, and experimentation.
 
-## 📌 Hurtiginformasjon
-
-- **Servernavn:** OsloMet Gaming Minecraft
-- **Driftes av:** OsloMet Gaming
-- **Servertype:** (Survival / SMP / Modded / Vanilla+)
-- **Minecraft‑versjon:** (f.eks. 1.20.4)
-- **Loader:** (Vanilla / Fabric / Forge / Paper)
-- **Whitelist:** Ja / Nei
-- **Voice chat:** Ja / Nei (f.eks. Simple Voice Chat)
+This wiki serves as the central documentation hub for:
+- Players and contributors
+- Researchers and organizers
+- Developers and technical staff
 
 ---
 
-## 🔗 Viktige lenker
+## Seasons Overview
 
-- 💬 Discord: *(legg inn lenke)*
-- 📦 Mods/Plugins: *(CurseForge / Modrinth / GitHub)*
-- 🗺️ Dynmap / BlueMap: *(valgfritt)*
-- 🛠️ Serverstatus: *(valgfritt)*
+- **2024–2025** – Foundation season
+- **2025–2026** – Expansion and refinement
+- **2026–2027** – Planned future season (launching mid-August)
 
----
-
-## 📚 Wiki‑innhold
-
-- [Kom i gang](./getting-started.md)
-- [Regler](./rules.md)
-- [Mods & Plugins](./mods-and-plugins.md)
-- [Kommandoer](./commands.md)
-- [Roller & Rettigheter](./roles.md)
-- [Admin & Drift](./admin.md)
-- [FAQ](./faq.md)
-- [Endringslogg](./changelog.md)
+Each season has its own page with detailed information.
 
 ---
 
-🧠 **Tips:** Hvis noe mangler eller er uklart, ta kontakt på Discord!
+## Quick Links
+
+- [About BlockMets](About-BlockMets)
+- [Gameplay](Gameplay)
+- [Mods and Plugins](Mods-and-Plugins)
+- [Rules and Conduct](Rules-and-Conduct)
+- [FAQ](FAQ)
