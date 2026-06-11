@@ -1,13 +1,21 @@
+# Intro
 Here u can find info and templates for discord messages. Feel free to copy paset stuff, i know i do :P
 
-## Exampels
+Resources:
+[Discord Markdown Support](https://www.markdownguide.org/tools/discord/)
+
+# Exampels
 ```
 
 ```
 
 ## Dicord post log
-In this section im pitting markdown text for the messages I posted in th
-### Sspect | Bastian — 03/07/2024 12:23
+In this section im putting markdown text for the messages I posted in the OMG -> MC chatt. Newest at the top.
+
+
+
+
+# Sspect | Bastian — 03/07/2024 12:23
 ```
 @Minecraft
 # :tada: Minecraft Server Launch! :tada:
