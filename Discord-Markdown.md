@@ -10,7 +10,7 @@ Resources:
 
 ```
 
-## Dicord post log
+# Dicord post log
 In this section im putting markdown text for the messages I posted in the OMG -> MC chatt. Newest at the top.
 
 
