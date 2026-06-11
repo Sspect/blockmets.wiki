@@ -2,7 +2,8 @@
 Here u can find info and templates for discord messages. Feel free to copy paset stuff, i know i do :P
 
 Resources:
-[Discord Markdown Support](https://www.markdownguide.org/tools/discord/)
+- [Discord Markdown Support](https://www.markdownguide.org/tools/discord/)
+- [Markdown Text 101](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline)
 
 # Exampels
 ```
