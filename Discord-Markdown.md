@@ -16,7 +16,7 @@ In this section im putting markdown text for the messages I posted in the OMG ->
 
 
 
-# Sspect | Bastian — 03/07/2024 12:23
+## Sspect | Bastian — 03/07/2024 12:23
 ```
 @Minecraft
 # :tada: Minecraft Server Launch! :tada:
