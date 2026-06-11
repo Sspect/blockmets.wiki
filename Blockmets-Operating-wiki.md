@@ -1,6 +1,24 @@
-# BlockMets — OsloMet Gaming Minecraft
+# Welcome to the **BlockMets Wiki**
 
-Welcome to **BlockMets**, the long‑running Minecraft SMP operated by **OsloMet Gaming**.
+BlockMets is a minecraft(MC) survival multiplayer(SMP) server funded by OsloMet Gaming(OMG).
+
+I am treating this wiki as a kind of diary - (Bastian Stokke Opsal || Sspect)
+
+Here you can find information about how blockmets has developed and how it is operated now. I have operated the Minecraft server for a while, And I am creating this wiki to collect information about what I have learned. I plan to continue with BlockMets for a while longer. If I ever stop, and you are taking over, this wiki could be useful.
+
+The server, website and announcements have been worked on by me since 03/07/2024
+
+A special thanks to server admins:
+
+[2024-2025](https://blockmets.no/archive.html)
+
+- Nola (missing last name)
+- Julien de Koe
+
+[2025-2026](https://blockmets.no/archive.html)
+
+- Nola (missing last name)
+- Andreas (missing last name)
 
 This repository hosts:
 - The **current season’s website**
@@ -11,10 +29,7 @@ At the end of a season, this repository is **duplicated to create an archived co
 
 ---
 
-## What is BlockMets?
-
-BlockMets is a **community‑driven Survival Multiplayer (SMP) Minecraft server** run by OsloMet Gaming.
-
+## BlockMets
 The goal is to provide:
 - A **mostly vanilla experience**
 - A **safe and friendly environment**
