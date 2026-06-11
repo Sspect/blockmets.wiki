@@ -1,5 +1,4 @@
-# Here u can find info and templates for discord messages.
-Feel free to copy paset stuff, i know i do :P
+Here u can find info and templates for discord messages. Feel free to copy paset stuff, i know i do :P
 
 ## Exampels
 ```
