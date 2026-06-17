@@ -1,0 +1,15 @@
+<img width="64" height="64" alt="server-icon-green-black" src="https://github.com/user-attachments/assets/19c4c4a2-d444-450a-8a4f-e074ee582ea9" />
+<img width="64" height="64" alt="server-icon-green-white" src="https://github.com/user-attachments/assets/0827c2be-182d-44dd-9b56-f61f033af2b0" />
+<img width="64" height="64" alt="server-icon-red-black" src="https://github.com/user-attachments/assets/a211ce3f-5a20-45a8-be54-b91604effc54" />
+<img width="64" height="64" alt="server-icon-red-turcois" src="https://github.com/user-attachments/assets/8681eb3c-21a5-4b69-92c6-bd533609eba4" />
+<img width="64" height="64" alt="server-icon-blue-red" src="https://github.com/user-attachments/assets/be01f820-c02e-414a-9999-0920aed77fe7" />
+<img width="64" height="64" alt="server-icon-red-pinc" src="https://github.com/user-attachments/assets/761ad23d-cfda-4a41-b161-90dfc27e9ec8" />
+<img width="64" height="64" alt="server-icon-lightgreen" src="https://github.com/user-attachments/assets/cc69d0da-1159-4741-bc9b-9c284fc5b2a4" />
+<img width="64" height="64" alt="server-icon-darkblue" src="https://github.com/user-attachments/assets/368a87b3-55ae-4f46-8f5f-521140de2221" />
+<img width="64" height="64" alt="server-icon-orange-yelow" src="https://github.com/user-attachments/assets/6a51c340-c502-49ce-b4e1-e983d9ab99c7" />
+<img width="64" height="64" alt="server-icon-gay" src="https://github.com/user-attachments/assets/3a1c7eec-5a8d-4425-b4a0-f0ce677ea5f2" />
+<img width="64" height="64" alt="server-icon-trans" src="https://github.com/user-attachments/assets/a37d0dbb-78e7-48e5-b8cc-2c96b680943c" />
+<img width="64" height="64" alt="server-icon" src="https://github.com/user-attachments/assets/47b44809-011d-47ea-b0e3-3855e17f068e" />
+<img width="64" height="64" alt="server-icon-blue-red-yellow" src="https://github.com/user-attachments/assets/75301fd6-4aa6-401f-b45a-74333ea6a719" />
+<img width="64" height="64" alt="server-icon-orange-black" src="https://github.com/user-attachments/assets/cf319d9c-7fe1-4ec2-9b47-4e84f8558ce3" />
+<img width="64" height="64" alt="server-icon-purpol-black" src="https://github.com/user-attachments/assets/ff2e59f4-6b5e-4695-887e-8ec06c486353" />
