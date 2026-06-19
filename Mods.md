@@ -1,4 +1,4 @@
-bluemap 2026 port
+bluemap port
 
 config/bluemap/webserver.conf
 ```
