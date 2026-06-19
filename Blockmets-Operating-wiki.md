@@ -24,7 +24,9 @@ This repository hosts:
 - The **current season’s website**
 - The **only official BlockMets Wiki**
 
+
 All BlockMets documentation is stored in this repository during an active season. When a season ends, the repository is duplicated to create an archived copy for that semester. The original repository stays active and is updated for the next season.
+
 ---
 
 ## BlockMets
