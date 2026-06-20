@@ -11,24 +11,24 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/2024-2025/2024-2025-mods">24/25 mods</a></td>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/2024-2025/2024-2025-notes">24/25 notes</a></td>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/2024-2025/2024-2025-web">24/25 web</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/2024-2025-mods">24/25 mods</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/2024-2025-notes">24/25 notes</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/2024-2025-web">24/25 web</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/2025-2026/2025-2026-mods">25/26 mods</a></td>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/2025-2026/2025-2026-notes">25/26 notes</a></td>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/2025-2026/2025-2026-web">25/26 web</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/2025-2026-mods">25/26 mods</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/2025-2026-notes">25/26 notes</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/2025-2026-web">25/26 web</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/summer-2026/summer-2026-mods">su26 mods</a></td>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/summer-2026/summer-2026-notes">su26 notes</a></td>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/summer-2026/summer-2026-web">su26 web</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/summer-2026-mods">su26 mods</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/summer-2026-notes">su26 notes</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/summer-2026-web">su26 web</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/2026-2027/2026-2027-mods">26/27 mods</a></td>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/2026-2027/2026-2027-notes">26/27 notes</a></td>
-<td><a href="https://github.com/Sspect/blockmets/wiki/Seasons/2026-2027/2026-2027-web">26/27 web</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/2026-2027-mods">26/27 mods</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/2026-2027-notes">26/27 notes</a></td>
+<td><a href="https://github.com/Sspect/blockmets/wiki/2026-2027-web">26/27 web</a></td>
 </tr>
 </tbody>
 </table>
@@ -39,6 +39,6 @@
 - [About BlockMets](https://github.com/Sspect/blockmets/wiki/About-BlockMets)
 
 Resources
-- [OMG Logos](https://github.com/Sspect/blockmets/wiki/Resources/OMG%20Logos)
-- [Links](https://github.com/Sspect/blockmets/wiki/Resources/Links)
-- [Tools](https://github.com/Sspect/blockmets/wiki/Resources/Tools)
+- [OMG Logos](https://github.com/Sspect/blockmets/wiki/OMG%20Logos)
+- [Links](https://github.com/Sspect/blockmets/wiki/Links)
+- [Tools](https://github.com/Sspect/blockmets/wiki/Tools)
