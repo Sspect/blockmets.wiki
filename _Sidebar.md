@@ -1,41 +1,44 @@
-- Home
-- Mods
-<table border="1" cellpadding="8" cellspacing="0" width="100%">
+- [Home](/Home)
+- [Mods](/Mods)
+<table>
 <caption><strong>Seasons Quick Links</strong></caption>
 <thead>
-<tr bgcolor="#eaeef2">
-<th align="left">Mods</th>
-<th align="left">Notes</th>
-<th align="left">Web</th>
+<tr>
+<th>Mods</th>
+<th>Notes</th>
+<th>Web</th>
 </tr>
 </thead>
 <tbody>
-<tr bgcolor="#ffffff">
-<td><a href="/Seasons/2024-2025-mods"><strong>2024&#8209;2025&#8209;mods</strong></a></td>
-<td><a href="/Seasons/2024-2025-notes"><strong>2024&#8209;2025&#8209;notes</strong></a></td>
-<td><a href="/Seasons/2024-2025-web"><strong>2024&#8209;2025&#8209;web</strong></a></td>
+<tr>
+<td><a href="/Seasons/2024-2025-mods">24/25 mods</a></td>
+<td><a href="/Seasons/2024-2025-notes">24/25 notes</a></td>
+<td><a href="/Seasons/2024-2025-web">24/25 web</a></td>
 </tr>
-<tr bgcolor="#f6f8fa">
-<td><a href="/Seasons/2025-2026-mods"><strong>2025&#8209;2026&#8209;mods</strong></a></td>
-<td><a href="/Seasons/2025-2026-notes"><strong>2025&#8209;2026&#8209;notes</strong></a></td>
-<td><a href="/Seasons/2025-2026-web"><strong>2025&#8209;2026&#8209;web</strong></a></td>
+<tr>
+<td><a href="/Seasons/2025-2026-mods">25/26 mods</a></td>
+<td><a href="/Seasons/2025-2026-notes">25/26 notes</a></td>
+<td><a href="/Seasons/2025-2026-web">25/26 web</a></td>
 </tr>
-<tr bgcolor="#ffffff">
-<td><a href="/Seasons/summer-2026-mods"><strong>summer&#8209;2026&#8209;mods</strong></a></td>
-<td><a href="/Seasons/summer-2026-notes"><strong>summer&#8209;2026&#8209;notes</strong></a></td>
-<td><a href="/Seasons/summer-2026-web"><strong>summer&#8209;2026&#8209;web</strong></a></td>
+<tr>
+<td><a href="/Seasons/summer-2026-mods">su26 mods</a></td>
+<td><a href="/Seasons/summer-2026-notes">su26 notes</a></td>
+<td><a href="/Seasons/summer-2026-web">su26 web</a></td>
 </tr>
-<tr bgcolor="#f6f8fa">
-<td><a href="/Seasons/2026-2027-mods"><strong>2026&#8209;2027&#8209;mods</strong></a></td>
-<td><a href="/Seasons/2026-2027-notes"><strong>2026&#8209;2027&#8209;notes</strong></a></td>
-<td><a href="/Seasons/2026-2027-web"><strong>2026&#8209;2027&#8209;web</strong></a></td>
+<tr>
+<td><a href="/Seasons/2026-2027-mods">26/27 mods</a></td>
+<td><a href="/Seasons/2026-2027-notes">26/27 notes</a></td>
+<td><a href="/Seasons/2026-2027-web">26/27 web</a></td>
 </tr>
 </tbody>
 </table>
-Seasons
-- 
-Discord
+
+- [Seasons](/Seasons)
+- [Discord Messages](/Discord-Messages)
+- [World Download](/World-download)
+- [About BlockMets](/About-BlockMets)
+
 Resources
-/ OMG Logos
-/ Links
-/ Tools
+- [OMG Logos](/Resources/OMG%20Logos)
+- [Links](/Resources/Links)
+- [Tools](/Resources/Tools)
