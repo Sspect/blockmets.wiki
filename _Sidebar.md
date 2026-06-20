@@ -1,30 +1,34 @@
-Home
-Mods
-<table style="border-collapse: collapse; width: 100.065%;" border="1"><colgroup><col style="width: 24.8973%;"><col style="width: 24.8973%;"><col style="width: 25.0919%;"><col style="width: 25.0919%;"></colgroup>
+- Home
+- Mods
+<table border="1" cellpadding="8" cellspacing="0" width="100%">
+<caption><strong>Seasons Quick Links</strong></caption>
+<thead>
+<tr bgcolor="#eaeef2">
+<th align="left">Mods</th>
+<th align="left">Notes</th>
+<th align="left">Web</th>
+</tr>
+</thead>
 <tbody>
-<tr>
-<td>2024-2025</td>
-<td>Mods</td>
-<td>Notes</td>
-<td>Web</td>
+<tr bgcolor="#ffffff">
+<td><a href="/Seasons/2024-2025-mods"><strong>2024-2025-mods</strong></a></td>
+<td><a href="/Seasons/2024-2025-notes"><strong>2024-2025-notes</strong></a></td>
+<td><a href="/Seasons/2024-2025-web"><strong>2024-2025-web</strong></a></td>
 </tr>
-<tr>
-<td>2025-2026</td>
-<td>Mods</td>
-<td>Notes</td>
-<td>Web</td>
+<tr bgcolor="#f6f8fa">
+<td><a href="/Seasons/2025-2026-mods"><strong>2025-2026-mods</strong></a></td>
+<td><a href="/Seasons/2025-2026-notes"><strong>2025-2026-notes</strong></a></td>
+<td><a href="/Seasons/2025-2026-web"><strong>2025-2026-web</strong></a></td>
 </tr>
-<tr>
-<td>Summer 2026</td>
-<td>Mods</td>
-<td>Notes</td>
-<td>Web</td>
+<tr bgcolor="#ffffff">
+<td><a href="/Seasons/summer-2026-mods"><strong>summer-2026-mods</strong></a></td>
+<td><a href="/Seasons/summer-2026-notes"><strong>summer-2026-notes</strong></a></td>
+<td><a href="/Seasons/summer-2026-web"><strong>summer-2026-web</strong></a></td>
 </tr>
-<tr>
-<td>2026-2027</td>
-<td>Mods</td>
-<td>Notes</td>
-<td>Web</td>
+<tr bgcolor="#f6f8fa">
+<td><a href="/Seasons/2026-2027-mods"><strong>2026-2027-mods</strong></a></td>
+<td><a href="/Seasons/2026-2027-notes"><strong>2026-2027-notes</strong></a></td>
+<td><a href="/Seasons/2026-2027-web"><strong>2026-2027-web</strong></a></td>
 </tr>
 </tbody>
 </table>
