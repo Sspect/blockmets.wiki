@@ -12,13 +12,13 @@ A special thanks to server admins:
 
 [2024-2025](https://blockmets.no/archive.html)
 
-- Nola (missing last name)
-- Julien de Koe
+- Nola
+- Julien
 
 [2025-2026](https://blockmets.no/archive.html)
 
-- Nola (missing last name)
-- Andreas (missing last name)
+- Nola
+- Andreas
 
 This repository hosts:
 - The **current season’s website**
