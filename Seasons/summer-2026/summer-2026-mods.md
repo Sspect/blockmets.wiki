@@ -49,5 +49,14 @@
 			<td>None listed</td>
 			<td>To be confirmed</td>
 		</tr>
+		<tr>
+			<td><img alt="Simple Voice Chat icon" src="https://cdn.modrinth.com/data/9eGKb6K1/icon.png" /></td>
+			<td>Simple Voice Chat</td>
+			<td><a href="https://modrinth.com/mod/simple-voice-chat">Modrinth</a></td>
+			<td>Adds proximity voice chat with groups and configurable audio settings for multiplayer.</td>
+			<td>Server and client</td>
+			<td>None listed</td>
+			<td>To be confirmed</td>
+		</tr>
 	</tbody>
 </table>
