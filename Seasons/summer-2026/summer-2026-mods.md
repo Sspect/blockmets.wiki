@@ -41,13 +41,13 @@
 			<td>26.2 Fabric - exact API version to be recorded</td>
 		</tr>
 		<tr>
-			<td><img alt="RTPMod icon" src="../../Resources/image-insert/image.png" /></td>
-			<td>RTPMod</td>
-			<td><a href="https://modrinth.com/mod/rtpmod">Modrinth</a></td>
-			<td>Adds a /rtp command for random teleportation, with safe location checks and optional client install.</td>
+			<td><img alt="FastRTP icon" src="../../Resources/image-insert/FastRTP.png" /></td>
+			<td>FastRTP | Random Teleport</td>
+			<td><a href="https://modrinth.com/mod/fastrtp?version=26.2">Modrinth</a></td>
+			<td>Adds a fast /rtp command for random teleportation with safe spawn checks.</td>
 			<td>Server and client (optional on client)</td>
 			<td>None listed</td>
-			<td>To be confirmed</td>
+			<td>26.2</td>
 		</tr>
 		<tr>
 			<td><img alt="Simple Voice Chat icon" src="https://cdn.modrinth.com/data/9eGKb6K1/icon.png" /></td>
