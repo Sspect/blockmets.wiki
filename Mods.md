@@ -36,7 +36,7 @@ These are the mods I keep around because they solve recurring server problems wi
 		<td>None listed</td>
 	</tr>
 	<tr>
-		<td colspan="4">BlueMap is the live web map. I keep it around because it makes the world easier to inspect without joining the game. The webserver config lives in <code>config/bluemap/webserver.conf</code> and I use <code>25665</code>.</td>
+		<td colspan="4">BlueMap is the live web map. I keep it around because it makes the world easier to inspect without joining the game. The webserver config lives in <code>config/bluemap/webserver.conf</code> and I use <code>25665</code>. This might need to change if the server is ever hosted somewere else.<br><a href="http://oslo25.spillvert.no:25665/">Mapp as of 2026</a></td>
 	</tr>
 	<tr>
 		<td><img src="https://luckperms.net/img/logo.a4ca2166.svg" alt="LuckPerms" width="48"></td>
