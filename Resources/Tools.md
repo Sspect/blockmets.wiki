@@ -5,3 +5,9 @@ https://www.minecraft-schematics.com/login/
 
 project-orian-map
 https://www.planetminecraft.com/blog/project-orian-map/
+
+Server Icon Converter
+http://mcutils.com/server-icon-converter
+
+MOTD creator
+https://mctools.org/motd-creator?utm_source

@@ -5,7 +5,7 @@
 - Replacement link: https://modrinth.com/mod/fastrtp?version=26.2
 ![FastRTP | Random Teleport](FastRTP.png)
 ## Mod Icons (Primary)
-
+- Polymer: ![Polymer icon](image-2.png)
 - Simple Voice Chat: ![Simple Voice Chat icon](simple-voice-chat-icon.png)
 - BlueMap: ![BlueMap icon](bluemap-icon.png)
 - Universal Shops: ![Universal Shops icon](universal-shops-icon.png)

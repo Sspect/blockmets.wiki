@@ -50,6 +50,15 @@
 			<td>26.2</td>
 		</tr>
 		<tr>
+			<td><img alt="Universal Shops icon" src="../../Resources/image-insert/universal-shops-icon.png" /></td>
+			<td>Universal Shops</td>
+			<td><a href="https://modrinth.com/mod/universal-shops">Modrinth</a></td>
+			<td>Adds player-friendly shop functionality for buying and selling items.</td>
+			<td>Server and client</td>
+			<td><a href="https://modrinth.com/mod/polymer">Polymer</a></td>
+			<td>1.12.0+1.21.9</td>
+		</tr>
+		<tr>
 			<td><img alt="Simple Voice Chat icon" src="https://cdn.modrinth.com/data/9eGKb6K1/icon.png" /></td>
 			<td>Simple Voice Chat</td>
 			<td><a href="https://modrinth.com/mod/simple-voice-chat">Modrinth</a></td>
