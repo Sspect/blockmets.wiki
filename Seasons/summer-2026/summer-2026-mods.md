@@ -20,7 +20,7 @@
 			<td>A protection and administration mod, commonly called YAWP. It can protect areas and creations from actions performed by players, mobs, and the environment.</td>
 			<td>Server</td>
 			<td><a href="https://modrinth.com/mod/forge-config-api-port">Forge Config API Port</a> on Fabric</td>
-			<td>To be confirmed</td>
+			<td>26.2</td>
 		</tr>
 		<tr>
 			<td><img alt="Forge Config API Port icon" src="https://github.com/user-attachments/assets/f7dcb0ad-187f-447d-8921-8a57c3de866e" /></td>
@@ -29,7 +29,7 @@
 			<td>A library that makes the Forge and NeoForge configuration systems available to mods on Fabric and other mod loaders. It is required by the Fabric version of YAWP.</td>
 			<td>Server and client</td>
 			<td>Fabric API may be required by mods using the library</td>
-			<td>26.2 Fabric - exact mod version to be recorded</td>
+			<td>26.2</td>
 		</tr>
 		<tr>
 			<td><img alt="Fabric API icon" src="https://cdn.modrinth.com/data/P7dR8mSH/icon.png" /></td>
@@ -38,7 +38,7 @@
 			<td>The standard collection of hooks and compatibility APIs used by many Fabric mods. I keep it installed because several mods depend on functionality provided by it.</td>
 			<td>Server and client</td>
 			<td>Fabric Loader</td>
-			<td>26.2 Fabric - exact API version to be recorded</td>
+			<td>26.2</td>
 		</tr>
 		<tr>
 			<td><img alt="FastRTP icon" src="../../Resources/image-insert/FastRTP.png" /></td>
@@ -56,7 +56,16 @@
 			<td>Adds player-friendly shop functionality for buying and selling items.</td>
 			<td>Server and client</td>
 			<td><a href="https://modrinth.com/mod/polymer">Polymer</a></td>
-			<td>1.12.0+1.21.9</td>
+			<td>26.2</td>
+		</tr>
+		<tr>
+			<td><img alt="BMarker icon" src="../../Resources/image-insert/image-3.png" /></td>
+			<td>BMarker</td>
+			<td><a href="https://modrinth.com/plugin/bmarker/version/ZRiVWoLD">Modrinth</a></td>
+			<td>Adds BlueMap marker integration support for server-side marker management.</td>
+			<td>Server</td>
+			<td><a href="https://modrinth.com/project/aTaCgKLW">Silk (Any compatible version)</a>, <a href="https://modrinth.com/project/swbUV1cr">BlueMap (Any compatible version)</a>, <a href="https://modrinth.com/project/P7dR8mSH">Fabric API (Any compatible version)</a></td>
+			<td>26.2</td>
 		</tr>
 		<tr>
 			<td><img alt="Simple Voice Chat icon" src="https://cdn.modrinth.com/data/9eGKb6K1/icon.png" /></td>
@@ -65,7 +74,7 @@
 			<td>Adds proximity voice chat with groups and configurable audio settings for multiplayer.</td>
 			<td>Server and client</td>
 			<td>None listed</td>
-			<td>To be confirmed</td>
+			<td>26.2</td>
 		</tr>
 	</tbody>
 </table>

@@ -7,6 +7,7 @@
 ## Mod Icons (Primary)
 - Polymer: ![Polymer icon](image-2.png)
 - Simple Voice Chat: ![Simple Voice Chat icon](simple-voice-chat-icon.png)
+- BMarker: ![BMarker icon](image-3.png)
 - BlueMap: ![BlueMap icon](bluemap-icon.png)
 - Universal Shops: ![Universal Shops icon](universal-shops-icon.png)
 - TAB: ![TAB icon](tab-icon.png)
