@@ -85,5 +85,14 @@
 			<td>None listed</td>
 			<td>26.2</td>
 		</tr>
+		<tr>
+			<td><img alt="Melius Commands icon" src="https://cdn.modrinth.com/data/lCC4AmlO/6facac79f8950f9e45a1685011b2fc3983a979ff.png" /></td>
+			<td>Melius Commands</td>
+			<td><a href="https://modrinth.com/mod/melius-commands">Modrinth</a></td>
+			<td>Lightweight command utility mod that adds helpful server administration and gameplay commands.</td>
+			<td>Server and client (optional on client)</td>
+			<td>None listed</td>
+			<td>26.2</td>
+		</tr>
 	</tbody>
 </table>
