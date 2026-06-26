@@ -76,5 +76,14 @@
 			<td>None listed</td>
 			<td>26.2</td>
 		</tr>
+		<tr>
+			<td><img alt="TAB icon" src="https://cdn.modrinth.com/data/gG7VFbG0/4a7fcab5db748296adac920926efff93b1da416d_96.webp" /></td>
+			<td>TAB</td>
+			<td><a href="https://modrinth.com/plugin/tab-was-taken?version=26.2&loader=fabric">Modrinth</a></td>
+			<td>An all-in-one plugin for displaying information in various places on the server.</td>
+			<td>Server</td>
+			<td>None listed</td>
+			<td>26.2</td>
+		</tr>
 	</tbody>
 </table>
