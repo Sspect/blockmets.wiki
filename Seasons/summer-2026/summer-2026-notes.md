@@ -58,3 +58,18 @@ Someone pointed out that "anarchy" might sound like hacks are allowed. Since [2b
 ## Source Files
 - New model source file: `Seasons/summer-2026/files/models/new/summer-mayhem-logo.gltf`
 - Old model source file: `Seasons/summer-2026/files/models/old/summer-anarchy-logo.bbmodel`
+
+
+
+# MOTD
+
+
+I recomend using [this](https://mctools.org/motd-creator) to format text. The "Center the lines" thing dont work i think. i couldent make it work at least.
+
+See more detailse on [MOTD](https://github.com/Sspect/blockmets/wiki/motd)
+
+## Visual
+the coral bacround is my texturepack:
+![alt text](image.png)
+
+## 
