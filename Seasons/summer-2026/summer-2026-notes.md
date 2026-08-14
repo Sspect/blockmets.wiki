@@ -72,4 +72,6 @@ See more detailse on [MOTD](https://github.com/Sspect/blockmets/wiki/motd)
 the coral bacround is my texturepack:
 ![alt text](image.png)
 
-## 
+## "code"
+motd=Â§aÂ§lBLOCKMETS Â§eÂ§lSUMMER Â§cÂ§lMAYHEMÂ§r\nÂ§7Build. Hoard. Hide. Â§cPvP unlocks July 3
+network-compression-threshold=256
