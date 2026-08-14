@@ -96,3 +96,20 @@
 		</tr>
 	</tbody>
 </table>
+
+
+### Compleat mod list:
+Im about to wipe the summer brake 2026 files, so here r the name of every file in the mod folder:
+- bluemap-5.22-fabric.jar
+- fabric-api-0.153.0+26.2.jar
+- fabric-language-kotlin-1.13.12+kotlin.2.4.0.jar
+- FastRTP-1.5.9-26.2.jar
+- ForgeConfigAPIPort-v26.2.0-mc26.2.x-Fabric.jar
+- ledger-1.3.23.jar
+- melius-commands-2.1.3+26.2.jar
+- polymer-bundled-0.17.0+26.2-rc-2.jar
+- "TAB v6.1.0.jar"
+- universal_shops-1.15.0+26.2.jar
+- worldedit-mod-7.4.4-beta-01.jar
+- yawp-26.2-fabric-0.6.3-beta4.jar
+
